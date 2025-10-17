@@ -1,0 +1,17 @@
+.container {
+    display: flex;
+    gap:10px;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 10px;
+}
+
+.cajas {
+    flex:1;
+    background-color: black;
+    color:white;
+    text-align: center;
+    margin:2px;
+    padding: 20px;
+    border-radius: 15px;
+    justify-content: space-around;
+}
