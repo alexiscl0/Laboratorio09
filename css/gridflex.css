@@ -23,7 +23,9 @@ main {
 }
 article {
     background: white;
+    border: 2px solid black;
     flex:3;
+    height: 20px;
     padding:16px;
     border-radius: 8px;
 }
@@ -32,4 +34,5 @@ aside {
     background: white;
     padding:16px;
     border-radius: 8px;
+    border: 2px solid black ;
 }

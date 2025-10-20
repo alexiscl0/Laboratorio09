@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  min-height: 100vh;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 200px 1fr; 
+  min-height: 100vh;
+}
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  background: #17324d;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+.item{
+  flex: 1;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+.stats {
+  flex: 1;
+  display: flex; 
+  gap: 50px;
+}
+.estadisticas{
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  box-sizing: border-box;
+  min-height: 50vh;
+}
+.graph{
+  border: 2px solid black;
+  margin: 10px;
+}
+.card {
+  font-size: 60px;
+  box-sizing: border-box;
+  background: #fff;
+  border: 1px solid #ccc; 
+  width: 480px;
+  height: 300px;
+  padding: 100px;
+  text-align: center;
+  justify-content: center;
+  margin-left: 50px;
+  box-shadow: 2px 2px 15px;
+}
+.blue{
+    background: #17324d;
+    color: white;
+}
+img{
+   height: 100px;
+   width: auto;
+   padding: 10px;
+}
